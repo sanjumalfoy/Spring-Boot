@@ -36,4 +36,11 @@ public class UserController {
         return userService.registerUser(user);
     }
 
+    @PostMapping("/login")
+    public String userLogin(@RequestBody Users user) {
+        // System.out.println(user);
+        return userService.verifyUser(user);
+    }
+    
+
 }

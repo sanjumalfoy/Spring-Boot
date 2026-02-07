@@ -6,24 +6,24 @@ import jakarta.persistence.Id;
 @Entity
 public class Users {
     @Id
-    private int id;
+    private Integer id;
     private String name;
     private String password;
 
     public Users(){
     }
 
-    public Users(int id, String name, String password) {
+    public Users(Integer id, String name, String password) {
         this.id = id;
         this.name = name;
         this.password = password;
     }
 
-    public int getId() {
+    public Integer getId() {
         return id;
     }
 
-    public void setId(int id) {
+    public void setId(Integer id) {
         this.id = id;
     }
 
